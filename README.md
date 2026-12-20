@@ -37,6 +37,45 @@ The completed controller was installed in an actual greenhouse and has been in p
 
 **[View the Complete Engineering Portfolio (PDF)](./DIODE_Greenhouse_Controller.pdf)**
 
+# Digital Greenhouse Temperature & Humidity Controller
+
+A complete electronic product development project by DIODE Engineering Group.
+
+## Project Gallery
+
+### 1. Mechanical Design and Enclosure Layout
+![Enclosure Layout](images/1.jpg)
+
+### 2. PCB Design – Component Side
+![PCB Component Side](images/2.jpg)
+
+### 3. PCB Design – Bottom Side
+![PCB Bottom Side](images/3.jpg)
+
+### 4. Circuit Schematic
+![Circuit Schematic](images/Schematic%20Prints_1.jpg)
+
+### 5. PCB Routing and Composite Drawing
+![PCB Composite Drawing](images/Composite%20Drawing_1.jpg)
+
+### 6. Final Product – Front View
+![Final Product](images/4.jpg)
+
+### 7. Final Product – Operating Display
+![Operating Display](images/5.jpg)
+
+### 8. Controller Installed in Greenhouse
+![Greenhouse Installation](images/7.jpg)
+
+### 9. Electronic Board – Operating Test
+![Operating Test](images/6.jpg)
+
+---
+
+**DIODE Engineering Group**
+
+*Engineering Ideas into Reality*
+
 ---
 
 **DIODE Engineering Group**  
