@@ -40,7 +40,7 @@ The completed controller was installed in an operating greenhouse and has been i
 
 ## Project Documentation
 
-**[View the Engineering Portfolio (PDF)](./DIODE_Greenhouse_Controller.pdf)**
+**[Download the Engineering Portfolio (PDF)](https://raw.githubusercontent.com/AliAsadiDesign/greenhouse-temperature-humidity-controller/main/DIODE_Greenhouse_Controller.pdf?utm_source=chatgpt.com)**
 
 ## Project Gallery
 
