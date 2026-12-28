@@ -9,7 +9,7 @@ This digital controller monitors greenhouse temperature and relative humidity us
 - **Humidity control:** switches a cold-fog humidifier on at the configured lower humidity threshold and off at the upper threshold.
 - **Temperature control:** switches a ventilation fan or air cooler on at the configured upper temperature threshold and off at the lower threshold.
 
-The controller includes a two-digit seven-segment display, status indicators, and a keypad for configuring the operating thresholds. If sensor communication is lost, both outputs are switched off until communication is restored.
+The controller includes a two-digit seven-segment display, status indicators, and a keypad for configuring operating thresholds. If sensor communication is lost, both outputs are switched off until communication is restored.
 
 ## Main Features
 
@@ -25,26 +25,22 @@ The controller includes a two-digit seven-segment display, status indicators, an
 
 ## My Responsibilities
 
-The complete product was independently developed, including:
-
-- Electronic circuit and schematic design
-- PCB design and layout using Altium Designer
-- Embedded firmware development using CodeVisionAVR
-- Mechanical enclosure design using CorelDRAW
-- Preparation of files for laser cutting
-- Final assembly and system integration
+The complete product was independently developed, including electronic circuit and schematic design, PCB design and layout using Altium Designer, embedded firmware development using CodeVisionAVR, mechanical enclosure design using CorelDRAW, preparation of laser-cutting files, final assembly, and system integration.
 
 ## Real-World Application
 
 The completed controller was installed in an operating greenhouse and has been in practical use for several years.
 
-## Project Documentation
+## Repository Structure
 
-**[Download the Engineering Portfolio (PDF)](https://raw.githubusercontent.com/AliAsadiDesign/greenhouse-temperature-humidity-controller/main/DIODE_Greenhouse_Controller.pdf?utm_source=chatgpt.com)**
+- [Engineering portfolio](Documents/DIODE_Greenhouse_Controller.pdf)
+- [User manual](Documents/User_Manual_EN.pdf)
+- [Hardware design notes](Hardware/README.md)
+- [Firmware notes](Firmware/README.md)
+- [Mechanical design notes](Mechanical/README.md)
+- [Project image gallery](images/)
 
 ## Project Gallery
-
-The gallery below includes all nine project images. The filenames and paths match the files stored in the `images/` directory.
 
 | Mechanical enclosure layout | PCB – component side |
 |:---:|:---:|
