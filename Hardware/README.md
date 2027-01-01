@@ -11,7 +11,12 @@ The hardware was designed for a greenhouse application using an AM2301 temperatu
 | `temp_humi.PrjPcb` | Altium Designer project file. Open this file to access the project and its associated design documents. |
 | `Sheet1.SchDoc` | Native schematic document. |
 | `PCB2.PcbDoc` | Native PCB layout document. |
+| [`PCB2.step`](PCB2.step) | 3D PCB model exported in STEP format for viewing and exchanging the board model with compatible CAD tools. |
 | `Greenhouse_Controller_Gerber_NC_Drill_Rev1.zip` | Manufacturing output package containing Gerber files and the NC drill file. |
+
+## 3D CAD Model
+
+The repository also includes [`PCB2.step`](PCB2.step), a STEP-format 3D model exported from the PCB design. STEP is a widely supported neutral CAD exchange format and can be opened in many mechanical CAD applications for viewing and design coordination. The STEP file is a 3D exchange model; use the native Altium project and PCB document for editing the original PCB design.
 
 ## Hardware Overview
 
